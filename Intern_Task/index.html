@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Student Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+  <div class="auth-card">
+    <div class="auth-header">
+      <div class="brand-icon">S</div>
+      <h2>Welcome Back</h2>
+      <p>Sign in to access your Student Portal</p>
+    </div>
+
+    <form id="loginForm" novalidate>
+      <div class="form-group" style="margin-bottom: 1.25rem;">
+        <label for="loginEmail">Email Address</label>
+        <input 
+          type="email" 
+          id="loginEmail" 
+          class="input-control" 
+          placeholder="admin@school.edu"
+          required
+        >
+        <span class="error-message" id="loginEmailError"></span>
+      </div>
+
+      <div class="form-group" style="margin-bottom: 1.5rem;">
+        <label for="loginPassword">Password</label>
+        <input 
+          type="password" 
+          id="loginPassword" 
+          class="input-control" 
+          placeholder="••••••••"
+          required
+        >
+        <span class="error-message" id="loginPasswordError"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%;">
+        Sign In
+      </button>
+    </form>
+
+    <div class="demo-credentials">
+      <p>💡 <strong>Demo Credentials:</strong></p>
+      <p>Email: <code>admin@school.edu</code> | Password: <code>admin123</code></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
